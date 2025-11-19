@@ -1,0 +1,5 @@
+﻿# Unreal Engine build output
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
